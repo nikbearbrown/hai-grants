@@ -19,6 +19,8 @@ Humanitarians AI Inc. is a nonprofit that builds and evaluates AI for public ben
 
 ## Conservation grants and wildlife technology
 
+**What we’re looking for:** Grants for wildlife and habitat conservation, environmental education, community science, and AI or other technology that helps people monitor or protect wildlife. List these opportunities here, separately from **AI for Good** and **AI Exposure**, even when AI is part of the project. Include the funder’s link, application status and deadline, and any partner requirements.
+
 [**LoonNet**](https://loonnet.humanitarians.ai/) uses interactive games to teach people how to share lakes with loons. The closest fit is an education pilot that tests whether boaters and young learners can recognize nesting areas and choose how to avoid disturbing them. Wildlife monitoring and conservation AI are separate research ideas that would require field partners and validation. These are leads, not applications or confirmed partnerships. Sponsor status checked December 2, 2026.
 
 | Opportunity | Sponsor deadline / status | What Humanitarians AI could contribute | Who could help |
