@@ -42,6 +42,6 @@ Cambridge Digital Minds is a research initiative at the University of Cambridge'
 
 ## Potential fit
 
-A fellow with ML evaluation experience could propose a fellowship project on testing model self-reports. A fellow with economics or policy training could fit social science and strategy, building on Humanitarians AI's work on AI's labor-market effects. The prize suits a small team: for example, an empirical study or benchmark of how agents in a multi-agent system treat one another, drawing on the [Agents as Graphs](https://github.com/nikbearbrown) work only as background, since entries must be new. A fellowship project and a prize entry could share a question but must each meet their own rules. No applicant, team or project has been decided.
+A fellow with ML evaluation experience could propose a fellowship project on testing model self-reports. A fellow with economics or policy training could fit social science and strategy, building on Humanitarians AI's work on AI's labor-market effects. The prize suits a small team: for example, an empirical study or benchmark of how agents in a multi-agent system treat one another. Entries must be new work, not published before November 2026. A fellowship project and a prize entry could share a question but must each meet their own rules. No applicant, team or project has been decided.
 
 Others can ask to attend the [Cambridge Digital Minds Workshop 2027](https://digitalminds.cam/workshop/) (August 7–8) through an expression-of-interest form; places are limited and not guaranteed.
